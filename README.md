@@ -3,10 +3,12 @@
 ⚠️ **Ce dépôt est une copie du projet original (GitLab privé), rendue publique à des fins de présentation dans un portfolio.**
 
 --- 
+
 **Soul-Mates** est un site web dynamique de type jeu à plusieurs.
 
 Ce projet a été réalisé dans le cadre d’un **travail de groupe**, en équipe de **4 étudiants**, mêlant développement et création de contenus.
 Soul-Mates est un site web dynamique proposant un jeu multijoueur autour de cocktails et d’ingrédients. Le projet a été réalisé en équipe de 4 étudiants.
+
 ---
 
 ## Contexte du projet
