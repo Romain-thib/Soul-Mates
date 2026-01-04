@@ -1,24 +1,46 @@
-# Projet MSI Soûl-Mates
+# Soul-Mates 🎶
 
-## Description du Projet
+⚠️ **Ce dépôt est une copie du projet original (GitLab privé), rendue publique à des fins de présentation dans un portfolio.**
 
-Le but de ce projet est de faire un quizz pour deviner les contenus d'un cocktail.
+--- 
+**Soul-Mates** est un site web dynamique de type jeu à plusieurs.
 
-## Notre équipe
+Ce projet a été réalisé dans le cadre d’un **travail de groupe**, en équipe de **4 étudiants**, mêlant développement et création de contenus.
+Soul-Mates est un site web dynamique proposant un jeu multijoueur autour de cocktails et d’ingrédients. Le projet a été réalisé en équipe de 4 étudiants.
+---
 
-On est composé de :
-- Nahel Delille (scrum master) 
-- Léo Leconte
-- Maxence Lawniczak
-- Romain Thibaut
+## Contexte du projet
 
-Notre nom d'équipe est "Les Soûl-Mates" (t'as compris).
+L’objectif était de concevoir et développer, un **site web complet**, intégrant :
+- un **backend fonctionnel**.
+- une **base de donnée**
+- une **interface utilisateur dynamique**
+- un **système de classement** entre les joueurs
 
-## Workflow 
+Le principe du jeu :
+- retrouver un cocktail à partir de ses ingrédients
+- ou retrouver les ingrédients d’un cocktail donné
 
-On a décidé de faire un developpeur branch workflow , chacun aura sa branch et mergera sur dev quand il aura fini.
+---
 
-## Logiciel
+## Stack technique
 
-On utilise PyCharm.
+- **Flask**
+- **SQLite**
+- **HTML**
+- **CSS**
+- **Tailwind CSS**
+- **Git** (travail collaboratif)
 
+---
+
+## Travail réalisé
+
+- Développement du backend complet, incluant :
+  - gestion de la base de données
+  - système de classement des joueurs
+  - endpoints pour les différentes mécaniques du jeu
+
+- Intégration et exploitation d’une API externe pour récupérer les données des cocktails
+- Participation à la conception fonctionnelle et à la structuration du projet
+- Collaboration en équipe via Git, avec gestion de branches, revues de code et intégration continue.
